@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://baydar.devtechlabs.xyz/sitemap.xml
+Sitemap: https://baidar.devtechlabs.xyz/sitemap.xml
